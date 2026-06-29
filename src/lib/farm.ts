@@ -4,20 +4,20 @@ export const farm = {
   tagline: "Slow days, grown well.",
   kicker: "KYATHANAHALLI · SRIRANGAPATNA",
   url: "https://honoluexperience.com",
-  phone: "[FILL]",
-  whatsapp: "[FILL]",
+  phone: "08296156825",
+  whatsapp: "918296156825",
   instagram: "[FILL]",
   tariff: "enquire",
   address: {
-    line1: "Kyathanahalli",
-    locality: "Srirangapatna",
+    line1: "163/1, near Shree Eshwara Devasthana, Doddegowdanakoppalu",
+    locality: "Kyathanahalli, Srirangapatna",
     region: "Karnataka",
-    postalCode: "[FILL]",
+    postalCode: "571427",
     country: "IN",
-    display: "Kyathanahalli, Srirangapatna, Karnataka",
+    display: "Kyathanahalli, Srirangapatna, Karnataka 571427",
   },
-  geo: { latitude: 0, longitude: 0 },
-  mapEmbed: "",
+  geo: { latitude: 12.449603387819813, longitude: 76.65366357511418 },
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3896.001759724881!2d76.65366357511418!3d12.449603387819813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf77467647555d%3A0x1a2ca1d1ad935f55!2sHonolu%20Experience%3A%20Farm%20Stay%20in%20a%20luxurious%20courtyard%20villa%20in%20Kyathanahalli%2C%20Srirangpatna!5e0!3m2!1sen!2sin!4v1782730422964!5m2!1sen!2sin",
 };
 
 export const daySteps = [
