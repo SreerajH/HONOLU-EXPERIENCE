@@ -67,6 +67,7 @@ export const stayDetails = [
 ];
 
 export const galleryImages = [
+  { src: "/images/hero-farm.jpg", alt: "Aerial view of Honolu Experience — farm, orchard and canal from above" },
   { src: "/images/gallery-1.jpg", alt: "The verandah sit-out — terracotta tiles, wooden chairs, open to the farm" },
   { src: "/images/gallery-2.jpg", alt: "The courtyard entrance hall with skylight and teak columns" },
   { src: "/images/gallery-3.jpg", alt: "The lounge sitting area — green sofa, warm lighting, handcrafted details" },
